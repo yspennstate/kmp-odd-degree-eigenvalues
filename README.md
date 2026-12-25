@@ -1,5 +1,7 @@
 # Odd-Degree Eigenvalues of the KMP Process on Hypergraphs
 
+Zenodo: [doi:10.5281/zenodo.24433749](https://doi.org/10.5281/zenodo.24433749) (all versions).
+
 Yitzchak Shmalo
 
 For a weighted hypergraph on $n$ vertices let $\omega_k$ be the smallest eigenvalue of the discrete
