@@ -15,7 +15,7 @@ eigenvalue of an explicit matrix with one row per hyperedge. For odd $k$ the ste
 for all weights exactly when an explicit inequality between the sizes of the complements holds, and for $k=1$ this
 inequality always holds, so $\omega_1\le\omega_3$ for all these hypergraphs.
 
-`main.tex` and `main.pdf` are the paper.
+`main.tex` and [`main.pdf`](main.pdf) are the paper.
 
 ## The check program
 
